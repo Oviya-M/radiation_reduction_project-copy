@@ -1,5 +1,20 @@
+# 🧠 Radiation Reduction Project
+## My Contributions
 
-# 🧠 Radiation Reduction Project – Software Setup & Usage
+This project was completed as a 3-person capstone team at the University of Washington.
+My work focused on the software, computer vision pipeline, and ROS2 integration for a robotic-assisted CT-guided biopsy system.
+
+## Key Contributions
+
+- Developed and refined the ROS2 software stack, contributing to motion planning workflows and real-time robot behavior debugging.
+
+- Calibrated the camera system and implemented ArUco marker detection in OpenCV to support accurate pose estimation.
+
+- Created internal documentation outlining ROS2 commands, development workflow, and system usage.
+
+- Maintained and updated the team’s GitHub repository with stable code, organized documentation, and workflow instructions.
+
+## Software Setup & Usage
 
 This document outlines how to replicate the ROS 2-based perception and control pipeline developed for the Elephant Robotics MyCobot 280 M5Stack robotic arm. This setup supports ArUco marker detection, MoveIt2-based motion planning, and real-time servo control.
 
